@@ -1,0 +1,5 @@
+.env
+flagged
+venv
+.venv/
+__pycache__/

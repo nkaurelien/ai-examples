@@ -1,0 +1,10 @@
+[project]
+name = "openai-api-basics"
+version = "0.1.0"
+description = "Scripts de découverte de l'API OpenAI (chat, traduction, transcription) — SDK openai 0.x"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "openai>=0.28,<1",
+    "python-dotenv>=1.0",
+]

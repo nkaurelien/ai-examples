@@ -1,0 +1,16 @@
+[project]
+name = "rag-langchain-streamlit-ollama"
+version = "0.1.0"
+description = "RAG local sur des pages web : LangChain, FAISS, Ollama et Streamlit"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "beautifulsoup4>=4.12,<5",
+    "faiss-cpu>=1.8,<2",
+    "langchain-community>=0.3,<0.4",
+    "langchain-core>=0.3,<0.4",
+    "langchain-ollama>=0.2,<0.4",
+    "langchain-text-splitters>=0.3,<0.4",
+    "python-dotenv>=1.0,<2",
+    "streamlit>=1.38,<2",
+]

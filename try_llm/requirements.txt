@@ -1,7 +1,0 @@
-openai
-python-dotenv
-ollama
-streamlit
-langchain 
-gradio 
-duckduckgo-search

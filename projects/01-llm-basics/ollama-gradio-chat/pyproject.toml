@@ -1,0 +1,10 @@
+[project]
+name = "ollama-gradio-chat"
+version = "0.1.0"
+description = "Chat minimal avec un LLM local Ollama dans une interface Gradio"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "gradio>=5",
+    "ollama>=0.4",
+]

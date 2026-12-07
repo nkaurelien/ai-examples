@@ -1,0 +1,12 @@
+[project]
+name = "ollama-web-search-agent"
+version = "0.1.0"
+description = "Agent ReAct LangChain avec recherche DuckDuckGo et LLM local Ollama, interface Streamlit"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "duckduckgo-search>=6",
+    "langchain>=0.3,<0.4",
+    "langchain-community>=0.3,<0.4",
+    "streamlit>=1.38",
+]

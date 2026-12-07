@@ -145,3 +145,20 @@ llama_index/*
 !llama_index/README.md
 
 *Zone.Identifier
+### Python / uv / projets IA ###
+.env
+.env.*
+!.env.example
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+flagged/
+index.json
+storage/
+!projects/05-data-preparation/document-conversion/storage/
+projects/05-data-preparation/document-conversion/storage/**
+!projects/05-data-preparation/document-conversion/storage/**/
+!projects/05-data-preparation/document-conversion/storage/**/.gitkeep
